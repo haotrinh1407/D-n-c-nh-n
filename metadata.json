@@ -1,0 +1,6 @@
+{
+  "name": "Sổ Công Cá Nhân — Quản Lý Chấm Công & Tính Lương",
+  "description": "Ứng dụng cá nhân giúp nhân viên hệ thống cửa hàng Phúc Long theo dõi chấm công, ca qua đêm, tăng ca, ngày lễ và đối chiếu tiền lương cuối tháng.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
